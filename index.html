@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>My Map</title>
+  <link href="https://unpkg.com/maplibre-gl@4/dist/maplibre-gl.css" rel="stylesheet">
+  <style>
+    body { margin: 0; }
+    #map { position: absolute; inset: 0; }
+    .pin { width: 18px; height: 18px; background: #000;
+           border-radius: 50%; border: 2px solid #fff; cursor: pointer; }
+    .popup img, .popup video { width: 240px; display: block; }
+  </style>
+</head>
+<body>
+  <div id="map"></div>
+  <script src="https://unpkg.com/maplibre-gl@4/dist/maplibre-gl.js"></script>
+  <script>
+    const map = new maplibregl.Map({
+      container: 'map',
+      style: 'https://demotiles.maplibre.org/style.json',
+      center: [0, 20],
+      zoom: 1.5
+    });
+
+    fetch('pins.json')
+      .then(r => r.json())
+      .then(pins => {
+        pins.forEach(p => {
+          const el = document.createElement('div');
+          el.className = 'pin';
+
+          const media = p.type === 'video'
+            ? `<video src="${p.media}" controls></video>`
+            : `<img src="${p.media}">`;
+
+          const popup = new maplibregl.Popup({ offset: 14 }).setHTML(
+            `<div class="popup">
+               <h3>${p.title}</h3>${media}
+               <p>${p.caption}</p><small>${p.date}</small>
+             </div>`
+          );
+
+          new maplibregl.Marker({ element: el })
+            .setLngLat([p.lng, p.lat])   // longitude first
+            .setPopup(popup)
+            .addTo(map);
+        });
+      });
+  </script>
+</body>
+</html>

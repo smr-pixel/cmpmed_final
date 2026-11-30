@@ -1,0 +1,11 @@
+[
+  {
+    "title": "First pin",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "date": "2026-10-12",
+    "type": "image",
+    "media": "media/photo1.jpg",
+    "caption": "A sentence or two about this moment."
+  }
+]
