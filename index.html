@@ -7,9 +7,25 @@
   <style>
     body { margin: 0; }
     #map { position: absolute; inset: 0; }
-    .pin { width: 18px; height: 18px; background: #000;
+    .pin { width: 18px; height: 18px; background: #3F6B5F;
            border-radius: 50%; border: 2px solid #fff; cursor: pointer; }
+    .popup {
+      background: #FBF6F2;
+      color: #6B4A3C;
+    }
     .popup img, .popup video { width: 240px; display: block; }
+    .popup h3 { color: #4A2B3C; }
+    .popup p { color: #6B4A3C; }
+    .popup small { color: #8B6B58; }
+    .popup a { color: #3F6B5F; }
+    .maplibregl-popup-content {
+      background: #FBF6F2;
+      border: 1px solid #BFA5B4;
+      box-shadow: 0 4px 12px rgba(74, 43, 60, 0.15);
+    }
+    .maplibregl-popup-tip {
+      border-top-color: #FBF6F2 !important;
+    }
   </style>
 </head>
 <body>
@@ -18,7 +34,7 @@
   <script>
     const map = new maplibregl.Map({
       container: 'map',
-      style: 'https://demotiles.maplibre.org/style.json',
+      style: 'style.json',
       center: [0, 20],
       zoom: 1.5
     });
@@ -38,6 +54,7 @@
             `<div class="popup">
                <h3>${p.title}</h3>${media}
                <p>${p.caption}</p><small>${p.date}</small>
+               <p><a href="${p.media}" target="_blank" rel="noopener">Open &rarr;</a></p>
              </div>`
           );
 
