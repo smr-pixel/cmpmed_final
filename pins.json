@@ -7,5 +7,15 @@
     "type": "image",
     "media": "dobra.html",
     "caption": "This was taken at 2:41 PM, one of the few times when Dobra Tea was not crowded. I studied for a few hours and ate an almond butter brownie, Lilikoumi, and a pot of black tea."
+  },
+
+  {
+    "title": "Alumni Hall",
+    "lat": 40.445572,
+    "lng": -79.953867,
+    "date": "2026-11-18",
+    "type": "image",
+    "media": "alumni.html",
+    "caption": "The second floor of Alumni Hall includes a balcony overlooking the ballroom. The cushioned chairs can be a quiet place to study if there are no events."
   }
 ]
