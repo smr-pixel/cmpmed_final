@@ -1,3 +1,4 @@
 media/alumni_hall.mp4 filter=lfs diff=lfs merge=lfs -text
 media/alumni_hall.MOV filter=lfs diff=lfs merge=lfs -text
 media/penguins.MOV filter=lfs diff=lfs merge=lfs -text
+alumni1.mp4 filter=lfs diff=lfs merge=lfs -text
