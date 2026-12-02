@@ -17,5 +17,14 @@
     "type": "video",
     "media": "alumni.html",
     "caption": "The second floor of Alumni Hall includes a balcony overlooking the ballroom. The cushioned chairs can be a quiet place to study if there are no events."
+  },
+  {
+    "title": "PPG Paints Arena",
+    "lat": 40.439481,
+    "lng": -79.989581,
+    "date": "2026-11-19",
+    "type": "video",
+    "media": "penguins.html",
+    "caption": "This video was taken at the start of a Penguins vs Blues game. It was also the Hockey Fights Cancer game. We don't need to talk about the final score..."
   }
 ]
