@@ -4,7 +4,7 @@
     "lat": 40.434916,
     "lng": -79.922670,
     "date": "2026-11-16",
-    "type": "image",
+    "type": "video",
     "media": "dobra.html",
     "caption": "This was taken at 2:41 PM, one of the few times when Dobra Tea was not crowded. I studied for a few hours and ate an almond butter brownie, loukoumi, and a pot of black tea."
   },
@@ -26,5 +26,50 @@
     "type": "video",
     "media": "penguins.html",
     "caption": "This video was taken at the start of a Penguins vs Blues game. It was also the Hockey Fights Cancer game. We don't need to talk about the final score..."
+  },
+  {
+    "title": "Coffee Bean Cafe",
+    "lat": 40.287298,
+    "lng": -79.376101,
+    "date": "2026-11-23",
+    "type": "video",
+    "media": "coffee_bean.html",
+    "caption": "Coffee Bean Cafe is a good place to study. It is open until 6pm, which is late for coffee shops in the area. I always enjoy their seasonal menu and the allergen friendly Truly Wize pastries from the local business."
+  },
+  {
+    "title": "Eat Unique",
+    "lat": 40.445601,
+    "lng": -79.948559,
+    "date": "2026-11-20",
+    "type": "video",
+    "media": "eatunique.html",
+    "caption": "Right between Pitt and CMU campuses, Eat Unique is a good spot for lunch, coffee, and studying."
+  },
+  {
+    "title": "Downtown Greensburg",
+    "lat": 40.299002,
+    "lng": -79.543310,
+    "date": "2026-11-21",
+    "type": "video",
+    "media": "greensburg.html",
+    "caption": "This clip was taken during the Christmas Parade in Downtown Greensburg, raising awareness of local organizations and marking the start of the holiday season."
+  },
+  {
+    "title": "Kirk S. Nevin Arena",
+    "lat": 40.308771,
+    "lng": -79.537061,
+    "date": "2026-11-23",
+    "type": "video",
+    "media": "kirk_s_nevin.html",
+    "caption": "The Kirk S. Nevin Arena is only open seasonally. I was excited to make use of the long public skate sessions that are mostly empty because they are during school hours."
+  },
+  {
+    "title": "Steep Mountain Tea Company",
+    "lat": 40.304524,
+    "lng": -79.546973,
+    "date": "2026-11-25",
+    "type": "video",
+    "media": "steep_mountain.html",
+    "caption": "Greensburg has so many coffee shops, but tea houses are harder to come by. Steep Mountain is in the historical train station, has two stories of seating, is decorated with many dinosaur figurines, and is clearly popular based on the crowd. I had masala chai."
   }
 ]
