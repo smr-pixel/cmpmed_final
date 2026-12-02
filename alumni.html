@@ -17,11 +17,75 @@
       height: 100%;
       object-fit: contain;
     }
+    .video-player {
+      position: relative;
+      width: 100%;
+      height: 100%;
+    }
+    .play-button {
+      position: absolute;
+      bottom: 1rem;
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 0.6rem 1rem;
+      border: 0;
+      border-radius: 0.25rem;
+      background: rgba(0, 0, 0, 0.75);
+      color: #fff;
+      font: inherit;
+      cursor: pointer;
+      line-height: 0;
+    }
+    .play-button svg {
+      display: block;
+      width: 1.5rem;
+      height: 1.5rem;
+      fill: currentColor;
+    }
+    .play-button.is-playing .play-icon,
+    .play-button:not(.is-playing) .pause-icon {
+      display: none;
+    }
+    .play-button:focus-visible {
+      outline: 2px solid #fff;
+      outline-offset: 3px;
+    }
   </style>
 </head>
 <body>
-  <video src="media/alumni_hall_web.mp4" autoplay muted loop playsinline>
-    Your browser does not support HTML video.
-  </video>
+  <div class="video-player">
+    <video id="alumni-video" src="media/alumni_hall_web.mp4" loop playsinline>
+      Your browser does not support HTML video.
+    </video>
+    <button class="play-button" type="button" aria-label="Play video">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path class="play-icon" d="M8 5v14l11-7z"></path>
+        <path class="pause-icon" d="M6 5h4v14H6zM14 5h4v14h-4z"></path>
+      </svg>
+    </button>
+  </div>
+  <script>
+    const video = document.getElementById('alumni-video');
+    const playButton = document.querySelector('.play-button');
+
+    function updatePlayButton() {
+      const isPlaying = !video.paused;
+      playButton.classList.toggle('is-playing', isPlaying);
+      playButton.setAttribute('aria-label', isPlaying ? 'Pause video' : 'Play video');
+    }
+
+    playButton.addEventListener('click', () => {
+      if (video.paused) {
+        video.play().catch(error => {
+          console.error('Unable to play the video:', error);
+        });
+      } else {
+        video.pause();
+      }
+    });
+
+    video.addEventListener('play', updatePlayButton);
+    video.addEventListener('pause', updatePlayButton);
+  </script>
 </body>
 </html>
